@@ -1,0 +1,24 @@
+{
+  "mejora2_double_dueling": {
+    "pesos": "weights/dqn_SpaceInvaders-v0_mejora2_double_dueling_weights_1690500.h5f",
+    "gamma": 0.99,
+    "n_episodios": 20,
+    "n_steps": 17075,
+    "recompensa_media": 19.4,
+    "q_accion_media": 2.8017542628732293,
+    "q_max_media": 2.8032168474832706,
+    "retorno_real_medio": 2.02951250130278,
+    "sesgo_medio": 0.772241761570449,
+    "mae_q_vs_g": 1.1354355941399008,
+    "pct_sobreestimado": 72.13469985358711,
+    "dueling": {
+      "identidad_ok": true,
+      "v_media": 2.773277491681921,
+      "v_std": 0.7955545895878988,
+      "spread_a_media": 0.061224756309241714,
+      "spread_a_p10": 0.026161614805459976,
+      "spread_a_p90": 0.10466648042201997,
+      "margen_top2_media": 0.014028279441102008
+    }
+  }
+}
