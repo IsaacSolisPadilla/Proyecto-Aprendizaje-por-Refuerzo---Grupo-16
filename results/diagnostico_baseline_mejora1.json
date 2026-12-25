@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "pesos": "weights/dqn_SpaceInvaders-v0_baseline_weights_1265000.h5f",
+    "gamma": 0.99,
+    "n_episodios": 20,
+    "n_steps": 18396,
+    "recompensa_media": 22.6,
+    "q_accion_media": 3.8981142492495455,
+    "q_max_media": 3.900426127303292,
+    "retorno_real_medio": 2.231269153423736,
+    "sesgo_medio": 1.6668450958258099,
+    "mae_q_vs_g": 1.866979339167481,
+    "pct_sobreestimado": 87.02435312024353
+  },
+  "mejora1_hiperparametros": {
+    "pesos": "weights/dqn_SpaceInvaders-v0_mejora1_hiperparametros_weights_1897500.h5f",
+    "gamma": 0.995,
+    "n_episodios": 20,
+    "n_steps": 19962,
+    "recompensa_media": 27.7,
+    "q_accion_media": 9.451857701008144,
+    "q_max_media": 9.454124661846828,
+    "retorno_real_medio": 4.43339230054813,
+    "sesgo_medio": 5.0184654004600135,
+    "mae_q_vs_g": 5.018679453817385,
+    "pct_sobreestimado": 99.9248572287346
+  }
+}
