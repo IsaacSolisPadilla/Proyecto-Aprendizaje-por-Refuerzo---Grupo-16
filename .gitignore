@@ -4,3 +4,5 @@ __pycache__/
 weights/
 *.h5f*
 checkpoint
+# Pesos finales de la entrega (mejora 1, step 1.897.500): sí se suben
+!/dqn_SpaceInvaders-v0_weights.h5f.*
